@@ -26,7 +26,6 @@ The dashboard provides **actionable insights** into UPI (Unified Payments Interf
 - `Screenshot.png` → Preview of the final dashboard.  
 
 ---
-
 ## 🚀 How to Use
 1. Clone the repository  
    ```bash
