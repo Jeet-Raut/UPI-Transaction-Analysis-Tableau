@@ -6,8 +6,7 @@ The dashboard provides **actionable insights** into UPI (Unified Payments Interf
 - **Demographic Analysis**: Number of transactions segmented by **age groups**.  
 - **Geographical Insights**: City-level breakdown of total transactions (Delhi, Mumbai, Hyderabad, Bangalore, etc.).
 
----
-
+--
 ## ⚡ Key Features
 - Interactive filters for **Bank Name, Currency, Device Type, Payment Mode, and Purpose**.  
 - Map visualization with **city-level transaction hotspots**.  
